@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Личный сайт Амира</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b1120;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #111827;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #293449;
+        }
+
+        .logo {
+            color: orange;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: orange;
+        }
+
+        .hero p {
+            color: #b7c1d1;
+            line-height: 1.7;
+            max-width: 550px;
+            margin: 0 auto 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: orange;
+            color: #111827;
+            padding: 14px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #ffbd45;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: orange;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #172235;
+            border: 1px solid #293449;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 650px;
+            margin: 15px auto;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .skill {
+            background: #172235;
+            border: 1px solid #293449;
+            padding: 20px;
+            border-radius: 12px;
+            min-width: 140px;
+        }
+
+        .skill h3 {
+            color: orange;
+            margin-bottom: 8px;
+        }
+
+        .telegram {
+            color: #38bdf8;
+            font-size: 21px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #111827;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 500px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                gap: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">МОЙ САЙТ</div>
+
+        <nav>
+            <a href="#about">Обо мне</a>
+            <a href="#skills">Навыки</a>
+            <a href="#goals">Цели</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Привет! Я <span>Амир</span></h1>
+
+        <p>
+            Добро пожаловать на мой личный сайт!
+            Я изучаю создание сайтов и развиваюсь
+            в сфере веб-разработки.
+        </p>
+
+        <a href="#about" class="button">
+            Узнать обо мне
+        </a>
+    </section>
+
+    <section class="section" id="about">
+        <h2>Обо мне</h2>
+
+        <div class="card">
+            <p>
+                Меня зовут Амир.
+                Я начинающий веб-разработчик.
+                Мне интересно создавать современные,
+                красивые и удобные сайты.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <h2>Мои навыки</h2>
+
+        <div class="skills">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Структура сайтов</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Дизайн и оформление</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Функции сайтов</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" id="goals">
+        <h2>Мои цели</h2>
+
+        <div class="card">
+            <p>
+                Изучить веб-разработку.<br>
+                Научиться создавать красивые сайты.<br>
+                Разработать собственные проекты.<br>
+                Получить опыт в создании сайтов.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="contacts">
+        <h2>Мои контакты</h2>
+
+        <div class="card">
+            <p>Связаться со мной можно через Telegram:</p>
+
+            <div class="telegram">@Free0550</div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Личный сайт Амира
+        <p>Создано с помощью HTML и CSS</p>
+    </footer>
+
+</body>
+</html>
